@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confirmation Email Redesign — A/B Review</title>
+<style>
+  :root {
+    --orange: #E8630A;
+    --orange-light: #EF8B22;
+    --navy: #27343D;
+    --grey: #53575A;
+    --line: #E3E6E8;
+    --bg: #F4F6F7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Roboto, Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: var(--navy);
+    color: #fff;
+    padding: 28px 24px 24px;
+  }
+  .wrap { max-width: 1360px; margin: 0 auto; }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+  }
+  header .sub { font-size: 14px; color: #B9C2C9; line-height: 1.6; max-width: 760px; }
+  .ask {
+    margin-top: 18px;
+    background: rgba(232,99,10,.14);
+    border-left: 4px solid var(--orange-light);
+    padding: 12px 16px;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #F2F5F7;
+    max-width: 760px;
+  }
+  .ask b { color: #fff; }
+  main { padding: 24px; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  @media (min-width: 1300px) { .grid { grid-template-columns: 1fr 1fr; } }
+  .panel {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .panel-head {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .tag {
+    display: inline-block;
+    background: var(--orange);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: .08em;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+  .panel-head h2 { margin: 0; font-size: 17px; font-weight: 700; }
+  .panel-head p { margin: 4px 0 0; font-size: 13px; color: var(--grey); line-height: 1.55; width: 100%; }
+  .panel-head a { color: #0979C3; font-size: 13px; font-weight: 600; text-decoration: none; }
+  .panel-head a:hover { text-decoration: underline; }
+  iframe { width: 100%; height: 78vh; min-height: 620px; border: 0; background: #fff; display: block; }
+  footer {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 8px 24px 40px;
+    font-size: 12.5px;
+    color: var(--grey);
+    line-height: 1.7;
+  }
+  footer .notice {
+    background: #FFF6EC;
+    border: 1px solid #F3D6B4;
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Move Confirmation Email &mdash; Redesign</h1>
+    <div class="sub">
+      Two versions of the proposed new confirmation email, rebuilt on the same visual system as the new RFQ email so the customer journey feels consistent. Both are identical except for one block. Scroll each panel independently to compare.
+    </div>
+    <div class="ask">
+      <b>What we need from you:</b> which version do we move forward with &mdash; A without the video, or B with it? Version B's video block is a placeholder pending Austin's shoot, so choosing B means either waiting on that or pointing the block at our existing written guides in the meantime.
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="grid">
+
+      <section class="panel">
+        <div class="panel-head">
+          <span class="tag">VERSION A</span>
+          <h2>No video</h2>
+          <p>The redesign on its own. Ready to ship as-is. <a href="version-a.html" target="_blank">Open full screen &rsaquo;</a></p>
+        </div>
+        <iframe src="version-a.html" title="Version A — confirmation email without video"></iframe>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <span class="tag">VERSION B</span>
+          <h2>With prep video</h2>
+          <p>Adds a &ldquo;How to prep your home for moving day&rdquo; video at the top of Get Ready to Pack. Packing bullets stay underneath as the skim version. <a href="version-b.html" target="_blank">Open full screen &rsaquo;</a></p>
+        </div>
+        <iframe src="version-b.html" title="Version B — confirmation email with prep video"></iframe>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="notice">
+    <b>This link is unlisted, not access-gated.</b> The page is not indexed by search engines and is not linked from anywhere, but anyone who has the URL can open it without signing in. Share it only with people who should see the draft.
+  </div>
+</footer>
+
+</body>
+</html>
